@@ -1,0 +1,3 @@
+# Ideas for Examples
+
+**Visual Script / Debugger**: based on the data flow lib, show how to register custom data types. Also show customization by adding "break on node" and "break on port" / "break on attribute", allow user to step. Simulate via pre-recorded attribute changes. This could be generalized by creating some kind of debugger interface. Think about adding a visual scripting base library, which is what the project's original intention was anyway.
